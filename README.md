@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Arash Samimi
+# 👋 Hi, I'm [Arash Samimi](https://awraesh.github.io/)
 
 **Learning new stuff everyDay** ✨
 
